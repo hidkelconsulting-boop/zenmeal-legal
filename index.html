@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suppression de compte - ZenMeal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f7f8f4; color: #1f2a22; line-height: 1.6; }
+    .wrap { min-height: 100vh; display: flex; justify-content: center; padding: 40px 20px; }
+    .content { max-width: 640px; width: 100%; }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; color: #184F3B; }
+    .subtitle { font-size: 15px; color: #666; margin-bottom: 32px; }
+    .card { background: #fff; border-radius: 16px; padding: 24px; margin-bottom: 16px; box-shadow: 0 4px 20px rgba(0,0,0,.06); }
+    .card h2 { font-size: 18px; font-weight: 700; color: #184F3B; margin-bottom: 16px; }
+    .card p { margin-bottom: 12px; font-size: 15px; }
+    .email-box { display: flex; align-items: center; gap: 12px; background: #E8F3EE; border-radius: 12px; padding: 16px; margin: 16px 0; }
+    .email-box a { color: #1F6B4F; font-weight: 700; font-size: 16px; text-decoration: none; }
+    .email-box a:hover { text-decoration: underline; }
+    ul { list-style: none; padding: 0; }
+    ul li { padding: 6px 0 6px 28px; position: relative; font-size: 15px; }
+    ul li::before { content: '\2713'; position: absolute; left: 0; color: #1F6B4F; font-weight: 700; }
+    .note { font-style: italic; color: #666; font-size: 14px; margin-top: 12px; }
+    .contact { display: flex; align-items: center; gap: 12px; font-size: 14px; color: #666; }
+    .btn { display: inline-block; margin-top: 24px; padding: 14px 28px; border-radius: 12px; background: #1F6B4F; color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; text-align: center; }
+    .btn:hover { background: #184F3B; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="content">
+      <h1>Suppression de compte et des donnees personnelles</h1>
+      <p class="subtitle">Cette application est editee par Eden Essences.</p>
+
+      <div class="card">
+        <h2>Comment faire votre demande</h2>
+        <p>Si vous souhaitez supprimer votre compte et toutes les donnees associees, vous pouvez en faire la demande en envoyant un email a :</p>
+        <div class="email-box">
+          <span style="font-size:20px;">&#9993;</span>
+          <a href="mailto:contact@edenessences.com?subject=Demande%20de%20suppression%20de%20compte%20ZenMeal">contact@edenessences.com</a>
+        </div>
+        <p>Merci d'indiquer l'adresse email utilisee lors de la creation de votre compte.</p>
+      </div>
+
+      <div class="card">
+        <h2>Delai de traitement</h2>
+        <p>Votre demande sera traitee dans un delai maximum de <strong>30 jours</strong>, conformement au Reglement General sur la Protection des Donnees (RGPD &ndash; Article 17).</p>
+      </div>
+
+      <div class="card">
+        <h2>Donnees supprimees</h2>
+        <p>Toutes les donnees personnelles associees a votre compte seront supprimees :</p>
+        <ul>
+          <li>Profil utilisateur (nom, email)</li>
+          <li>Profil cuisinier et specialites</li>
+          <li>Disponibilites et recettes soumises</li>
+          <li>Documents et certifications</li>
+          <li>Avis et evaluations</li>
+          <li>Adresses de prestation</li>
+          <li>Compte d'authentification</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Donnees conservees (obligation legale)</h2>
+        <p>Conformement a la legislation francaise, certaines donnees sont conservees :</p>
+        <ul>
+          <li>Historique des transactions et factures (obligation comptable)</li>
+          <li>Enregistrements de paiement (anonymises)</li>
+        </ul>
+        <p class="note">Ces donnees sont anonymisees et ne permettent plus de vous identifier.</p>
+      </div>
+
+      <div class="card">
+        <div class="contact">
+          <span style="font-size:18px;">&#10067;</span>
+          <span>Pour toute question, vous pouvez nous contacter a <strong>contact@edenessences.com</strong>.</span>
+        </div>
+      </div>
+
+      <a class="btn" href="mailto:contact@edenessences.com?subject=Demande%20de%20suppression%20de%20compte%20ZenMeal&body=Bonjour%2C%0A%0AJe%20souhaite%20demander%20la%20suppression%20de%20mon%20compte%20ZenMeal%20et%20de%20toutes%20les%20donnees%20associees.%0A%0AAdresse%20email%20utilisee%20%3A%20%5Bvotre%20email%20ici%5D%0A%0ACordialement.">Envoyer un email de demande</a>
+    </div>
+  </main>
+</body>
+</html>
